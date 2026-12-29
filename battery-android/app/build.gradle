@@ -1,8 +1,8 @@
 plugins { id 'com.android.application' }
 android {
     namespace 'com.salatiel.batteryguard'
-    compileSdk 35
-    defaultConfig { applicationId 'com.salatiel.batteryguard'; minSdk 28; targetSdk 35; versionCode 22; versionName '0.19.0-preview' }
+    compileSdk 36
+    defaultConfig { manifestPlaceholders = [appLabel: 'Battery']; applicationId 'com.salatiel.batteryguard'; minSdk 28; targetSdk 35; versionCode 23; versionName '0.20.0-desenvolvimento' }
     testOptions { unitTests { includeAndroidResources = true; all { systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2' } } }
     buildFeatures { aidl true; buildConfig true }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
@@ -16,10 +16,14 @@ android {
             }
         }
     }
-    buildTypes { debug { applicationIdSuffix ".batterypreview" }
+    buildTypes { debug { applicationIdSuffix ".figmateste"; manifestPlaceholders = [appLabel: "Battery Figma - teste"] }
         release { minifyEnabled false; signingConfig signingConfigs.userRelease } }
 }
 dependencies {
+    implementation files('libs/liquidglass-original.aar')
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.0.21'
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'com.caverock:androidsvg-aar:1.4'
     implementation 'androidx.core:core:1.13.1'
     implementation 'com.google.android.material:material:1.12.0'
     implementation 'androidx.appcompat:appcompat:1.7.0'
