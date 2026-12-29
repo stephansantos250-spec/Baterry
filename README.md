@@ -17,3 +17,7 @@ A versão 0.4.0 inclui verificação de novas Releases públicas ao abrir o app,
 - É um MVP para testes: o comportamento real e a instalação pelo próprio app ainda precisam ser validados no aparelho.
 
 O código-fonte e as instruções de publicação acompanham o kit público na Release. A chave privada de assinatura não faz parte dos arquivos públicos e nunca deve ser enviada a este repositório.
+
+## Prévia Android em desenvolvimento
+
+O código experimental focado em bateria está em [battery-android](battery-android/). Consulte [as limitações e instruções de teste](battery-android/LEIA-ME-PREVIA.md) antes de instalar ou modificar configurações de outros aplicativos. A prévia não é uma release final e não teve 60 fps verificados em aparelho.
