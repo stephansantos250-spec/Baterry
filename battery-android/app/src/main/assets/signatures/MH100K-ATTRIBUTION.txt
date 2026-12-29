@@ -1,0 +1,6 @@
+MH-100K dataset subset
+Creators: H. Bragança, V. Rocha, L. Barcellos, E. Souto, D. Kreutz, E. Feitosa (2023), “Android malware detection with MH-100K: An innovative dataset for advanced research”, Data in Brief 51, 109750.
+Source: https://github.com/Malware-Hunter/MH-100K-dataset, commit 8712b325b8674573aae5ad65c356638c34ba193a, data/processed/mh100_labels.csv
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ ; license text https://creativecommons.org/licenses/by/4.0/legalcode
+Changes: selected only SHA-256 values where CLASS=1 and each of vt_detection, VT_Malware_Deteccao and AZ_Malware_Deteccao is at least 10; normalized to lowercase, deduplicated, and sorted. Source spans 2010–2022 and is historical research data; scores are historical and not independently validated for this app. The upstream CSV has differences between CLASS and some detection counts; this deliberately restrictive intersection is not a claim of ground truth. No executable samples are distributed.
+Source CSV SHA-256: f648aa883864eb28104c8c487a522e874a286397472f89ffaa40600d4ec1270e

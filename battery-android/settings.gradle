@@ -1,0 +1,17 @@
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = 'BatteryGuard'
+include ':app'
+
+// Legacy binary resources are restored from text before Android resource processing.
+def encodedAssets = ['app/src/main/res/raw/security_orb_scan.webp', 'app/src/main/res/drawable-nodpi/security_orb.png', 'app/src/main/res/drawable-nodpi/security_battery_icon_background.png', 'app/src/main/res/drawable-nodpi/security_battery_icon_foreground.png']
+encodedAssets.eachWithIndex { path, index ->
+    def dest = file(path)
+    if (!dest.exists()) {
+        dest.parentFile.mkdirs()
+        def direct = file("encoded-assets/asset-${index + 1}.b64")
+        def encoded = direct.exists() ? direct.text.trim() : (0..99).collect { file(String.format("encoded-assets/asset-%d.%02d.part", index + 1, it)) }.findAll { it.exists() }.collect { it.text }.join('')
+        if (!encoded) throw new GradleException("Recurso codificado ausente: " + path)
+        dest.bytes = encoded.decodeBase64()
+    }
+}

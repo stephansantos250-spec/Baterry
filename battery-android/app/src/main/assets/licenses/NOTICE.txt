@@ -1,0 +1,6 @@
+Battery Mode Checker
+Third-party components:
+- Shizuku API and provider 13.1.5, RikkaApps: MIT. See SHIZUKU-MIT.txt.
+- AndroidX Core and its AndroidX dependencies, The Android Open Source Project: Apache License 2.0.
+- Kotlin runtime, JetBrains: Apache License 2.0.
+See APACHE-2.0.txt. Build/test-only dependencies are declared in app/build.gradle.
