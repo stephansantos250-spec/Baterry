@@ -1,0 +1,11 @@
+<resources>
+    <string name="connection_lost">Conexão encerrada. As restrições existentes não foram removidas.</string>
+    <string name="connecting_service">Conectando ao serviço autorizado…</string>
+    <string name="checking">Verificando restrições…</string>
+    <string name="checking_progress">Verificando %1$d/%2$d…</string>
+    <string name="metrics">%1$d apps · %2$d restritos · %3$d verificados</string>
+    <string name="app_count">%1$d apps</string>
+    <string name="percentage">%1$d%%</string>
+    <string name="unread_count">%1$d sem leitura</string>
+    <string name="custom_count">%1$d personalizados</string>
+</resources>
