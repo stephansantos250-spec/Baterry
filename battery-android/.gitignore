@@ -13,4 +13,4 @@ dist/
 /app/src/main/res/raw/security_orb_scan.webp
 /app/src/main/res/drawable-nodpi/security_orb.png
 /app/src/main/res/drawable-nodpi/security_battery_icon_background.png
-/app/src/main/res/drawable-nodyo/security_battery_icon_foreground.png
+/app/src/main/res/drawable-nodpi/security_battery_icon_foreground.png
